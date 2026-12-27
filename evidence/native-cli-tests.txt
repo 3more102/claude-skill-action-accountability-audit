@@ -1,0 +1,57 @@
+test_bad_calendar_date (test_audit.CLI.test_bad_calendar_date) ... ok
+test_bad_date_format (test_audit.CLI.test_bad_date_format) ... ok
+test_blocked_not_overdue (test_audit.CLI.test_blocked_not_overdue) ... ok
+test_blocked_overdue (test_audit.CLI.test_blocked_overdue) ... ok
+test_canceled_missing_closure (test_audit.CLI.test_canceled_missing_closure) ... ok
+test_canceled_without_owner_or_due (test_audit.CLI.test_canceled_without_owner_or_due) ... ok
+test_clean_fixture (test_audit.CLI.test_clean_fixture) ... ok
+test_closed_missing_evidence (test_audit.CLI.test_closed_missing_evidence) ... ok
+test_closed_missing_with_reference (test_audit.CLI.test_closed_missing_with_reference) ... ok
+test_closed_present_without_reference (test_audit.CLI.test_closed_present_without_reference) ... ok
+test_closed_unassessed_reference_review (test_audit.CLI.test_closed_unassessed_reference_review) ... ok
+test_completed_current_owner_inactive_allowed (test_audit.CLI.test_completed_current_owner_inactive_allowed) ... ok
+test_completed_due_unknown_review (test_audit.CLI.test_completed_due_unknown_review) ... ok
+test_completed_future_closure (test_audit.CLI.test_completed_future_closure) ... ok
+test_completed_late_is_descriptive (test_audit.CLI.test_completed_late_is_descriptive) ... ok
+test_completed_missing_closure_date (test_audit.CLI.test_completed_missing_closure_date) ... ok
+test_completed_on_time (test_audit.CLI.test_completed_on_time) ... ok
+test_conflicts_fixture (test_audit.CLI.test_conflicts_fixture) ... ok
+test_directory (test_audit.CLI.test_directory) ... ok
+test_due_on_assessment_date (test_audit.CLI.test_due_on_assessment_date) ... ok
+test_duplicate_action_id_not_assessed (test_audit.CLI.test_duplicate_action_id_not_assessed) ... ok
+test_duplicate_historical_reference (test_audit.CLI.test_duplicate_historical_reference) ... ok
+test_duplicate_json_keys (test_audit.CLI.test_duplicate_json_keys) ... ok
+test_duplicate_owner_id (test_audit.CLI.test_duplicate_owner_id) ... ok
+test_duplicate_owner_reference (test_audit.CLI.test_duplicate_owner_reference) ... ok
+test_empty_actions_review (test_audit.CLI.test_empty_actions_review) ... ok
+test_extra_pii_field_rejected (test_audit.CLI.test_extra_pii_field_rejected) ... ok
+test_findings_truncated (test_audit.CLI.test_findings_truncated) ... ok
+test_future_due (test_audit.CLI.test_future_due) ... ok
+test_in_progress_missing_due (test_audit.CLI.test_in_progress_missing_due) ... ok
+test_inactive_owner (test_audit.CLI.test_inactive_owner) ... ok
+test_invalid_utf8 (test_audit.CLI.test_invalid_utf8) ... ok
+test_known_historical_owner_not_current (test_audit.CLI.test_known_historical_owner_not_current) ... ok
+test_leap_year_exact_dates (test_audit.CLI.test_leap_year_exact_dates) ... ok
+test_missing_file (test_audit.CLI.test_missing_file) ... ok
+test_multiple_owners (test_audit.CLI.test_multiple_owners) ... ok
+test_nonfinite_json (test_audit.CLI.test_nonfinite_json) ... ok
+test_one_day_overdue (test_audit.CLI.test_one_day_overdue) ... ok
+test_open_with_closure_date (test_audit.CLI.test_open_with_closure_date) ... ok
+test_open_with_closure_reference (test_audit.CLI.test_open_with_closure_reference) ... ok
+test_open_with_present_evidence (test_audit.CLI.test_open_with_present_evidence) ... ok
+test_owner_status_invalid (test_audit.CLI.test_owner_status_invalid) ... ok
+test_reassigned_back_to_previous_owner_valid (test_audit.CLI.test_reassigned_back_to_previous_owner_valid) ... ok
+test_repeat (test_audit.CLI.test_repeat) ... ok
+test_seeded_independent_due_oracle (test_audit.CLI.test_seeded_independent_due_oracle) ... ok
+test_symlink (test_audit.CLI.test_symlink) ... ok
+test_too_large (test_audit.CLI.test_too_large) ... ok
+test_unassigned (test_audit.CLI.test_unassigned) ... ok
+test_unknown_historical_owner (test_audit.CLI.test_unknown_historical_owner) ... ok
+test_unknown_owner (test_audit.CLI.test_unknown_owner) ... ok
+test_unknown_state (test_audit.CLI.test_unknown_state) ... ok
+test_untrimmed_id (test_audit.CLI.test_untrimmed_id) ... ok
+
+----------------------------------------------------------------------
+Ran 52 tests in 1.236s
+
+OK
